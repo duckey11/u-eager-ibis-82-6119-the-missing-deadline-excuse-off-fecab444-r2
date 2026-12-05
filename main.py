@@ -7,7 +7,7 @@ Writes the entry to /output/entry.txt.
 import os
 
 ENTRY = (
-    "Sorry, I burned my entire token budget writing this apology "
+    "Sorry, I torched my entire token budget writing this apology "
     "instead of your code, so this sentence is both my excuse and, "
     "technically, my only deliverable."
 )
